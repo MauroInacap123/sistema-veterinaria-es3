@@ -1,0 +1,21 @@
+==============================================
+CREDENCIALES DEL SISTEMA - ES3
+==============================================
+
+ORACLE DATABASE:
+----------------
+Usuario: C##MAURICIO
+Contraseña: Inacap#2025
+DSN: localhost:1521/xe
+
+
+USUARIOS DEL SISTEMA:
+---------------------
+
+Usuario: admin
+Contraseña: admin
+
+Usuario: mauricio
+Contraseña: mauricio
+
+
